@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stylus-hid-codec"
+version = "2.0.0"
+description = "Example 7-byte stylus HID packet codec and pressure curve CLI"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+stylus-driver = "stylus_driver.cli:main"
